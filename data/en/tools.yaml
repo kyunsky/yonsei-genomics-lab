@@ -3,6 +3,7 @@
 - name: "Korean Microbial Genomics Atlas (KMGA)"
   type: "Genomic database"
   scope: "A One Health atlas of Korean bacterial pathogens — genomes, plasmids, and measured AST. Upload an assembled genome: its species is identified and the matching pipeline places your isolate among its nearest relatives, with their sequence types, resistance profiles, hosts, and origins."
+  updated: "Database updated on 19 Aug 2026"
   note: "Requires @yuhs.ac email verification"
   url: "https://kea.yonsei-microbial-genomics.org"
   link_label: "Visit"

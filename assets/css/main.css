@@ -271,6 +271,7 @@ h3{font-size:1.08rem;font-weight:600;margin-bottom:.4rem}
 .tool-card .partner-scope{font-size:1rem;word-break:keep-all}
 .tool-note{font-size:.85rem;color:var(--muted);margin-top:10px}
 .tool-note::before{content:"🔒 "}
+.tool-updated{font-size:.85rem;color:var(--muted);margin-top:10px}
 .tool-card:hover{color:inherit}
 .tool-link{
   display:inline-block;margin-top:14px;font-size:.9rem;font-weight:600;
