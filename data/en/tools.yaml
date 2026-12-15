@@ -1,8 +1,8 @@
 # Tools — add or edit entries here to update the TOOL page automatically.
 
-- name: "Korean Enterobacterales Atlas (KEA)"
+- name: "Korean Microbial Genomics Atlas (KMGA)"
   type: "Genomic database"
-  scope: "An atlas of genomic and antimicrobial resistance data from clinical Enterobacterales isolates in Korea"
+  scope: "A One Health atlas of Korean bacterial pathogens — genomes, plasmids, and measured AST. Upload an assembled genome: its species is identified and the matching pipeline places your isolate among its nearest relatives, with their sequence types, resistance profiles, hosts, and origins."
   note: "Requires @yuhs.ac email verification"
   url: "https://kea.yonsei-microbial-genomics.org"
   link_label: "Visit"
